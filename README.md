@@ -38,10 +38,10 @@ An ambient visual plugin for [DeepSeek Harness](https://github.com/deepseek-ai/d
 For a pinned download, paste the release tarball address into the same dialog instead:
 
 ```text
-https://github.com/Hatingone/dsh-ascii-cursor-trail/releases/download/v1.1.0/dsh-ascii-cursor-trail-1.1.0.tgz
+https://github.com/Hatingone/dsh-ascii-cursor-trail/releases/download/v1.1.1/dsh-ascii-cursor-trail-1.1.1.tgz
 ```
 
-The plugin has no build step or install scripts.
+The plugin has no build step, install scripts or runtime npm dependencies.
 
 ## Settings
 
@@ -64,16 +64,17 @@ Move the sliders and select **Save** to apply the change immediately and persist
 
 ## Development
 
-The package is plain JavaScript with no build step. The smoke test uses a mocked DOM and Canvas to check registration, rendering lifecycle, flight, live config updates, reduced motion, ignored touch input and cleanup.
+The package is plain JavaScript with no build step or dependencies to install. The smoke test uses a mocked DOM and Canvas to check registration, rendering lifecycle, flight, live config updates, reduced motion, ignored touch input and cleanup.
 
 ```sh
 git clone https://github.com/Hatingone/dsh-ascii-cursor-trail.git
 cd dsh-ascii-cursor-trail
-pnpm install
 pnpm test
 ```
 
-To try a local checkout in DSH, pass its absolute directory to **Add plugin**. Run `pnpm install` in the checkout first so its dependencies are present.
+`node test/smoke.mjs` runs the same test without pnpm. To try a local checkout in DSH, pass its absolute directory to **Add plugin**.
+
+The small schema runtime is vendored under [`vendor/`](vendor) so the plugin installs and runs without relying on a package manager's hoisting layout. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for attribution.
 
 ## License
 

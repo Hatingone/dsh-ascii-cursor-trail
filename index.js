@@ -1,5 +1,5 @@
 /** Host half: validates and persists the live-synced appearance settings. */
-import z from '@deepseek-ai/schemastery';
+import z from './vendor/schemastery/index.mjs';
 
 export const Config = z.object({
   size: z.number()
