@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ASCII cursor trail",
+    "description": "Move the pointer to leave a brief trail of tiny ASCII glyphs across the workspace, with several small glyphs at every point flying away from the pointer, downward and to the sides. The effect is click-through, follows the active light or dark theme and fades on its own. Reduced motion keeps a gentler flight without spinning. Glyph size and opacity are configurable on the plugin's page. Turn it on or off there too. It runs locally and makes no network requests."
+  }
+}
